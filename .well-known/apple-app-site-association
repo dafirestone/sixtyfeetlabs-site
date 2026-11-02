@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["356442KT35.com.sixtyfeetlabs.blindbracket"],
+        "components": [
+          { "/": "/blind-bracket/join", "comment": "Pool invite links" },
+          { "/": "/blind-bracket/join/*", "comment": "Pool invite links" }
+        ]
+      }
+    ]
+  }
+}
